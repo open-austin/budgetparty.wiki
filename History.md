@@ -16,7 +16,7 @@ Original core contributors to the budget party application are as follows:
 
 
 
-##Grant Funding | February 2017  
+## Grant Funding | February 2017  
 In February of 2017, Austin Budget Party had been [awarded a Mozilla Gigabit Community Fund grant](https://learning.mozilla.org/blog/mozilla-awards-241000-to-explore-the-intersection-of-gigabit-technology-and-civics-robotics-farming-and-more) to help design and develop a **Digital Mock City Council** experience with [austinbudget.party](https://austinbudget.party/).
 
 The goal of the grant was to create an online, open-source, digital budget debate platform and curriculum designed for middle and high school students to explore civic challenges and priorities.
