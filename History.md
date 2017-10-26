@@ -11,7 +11,6 @@ The event went well with over 30 attendees, refreshments, snacks, and good conve
 
 - Budget Expertise
   - [Grace Atkins](https://github.com/graceatkins)
-
 - Graphic & UX Design:
   - [Vickie O'Dell](https://github.com/VictoriaODell)
   - [Miles Gilbert](https://github.com/brainnews)
