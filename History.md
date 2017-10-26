@@ -46,4 +46,5 @@ The event existed in the following part:
 * Judging for a winning group
 * Panel discussion 
 
+
 [View the post-event blog post](https://medium.com/@glasshouse/budget-party-game-night-wrap-up-b359cf36108b) about the effect of the game. 
