@@ -1,6 +1,6 @@
 # History
-
-##Inception | July 2016 
+ 
+## Inception | July 2016 
 Budget Party started July 2016. Glasshouse Policy and Austin Monitor approached Open Austin to create an application for a game night they were hosting. With a month until the event, volunteers got to hacking on an interactive app that would later be called "budget Party". 
 
 The game night event had 4 parts as follows: a quick overview of the night, the game - which was done in small groups, and a panel discussion, and judging based on the submitted budgets. 
