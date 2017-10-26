@@ -7,12 +7,17 @@ The game night event had 4 parts as follows: a quick overview of the night, the 
 
 The event went well with over 30 attendees, refreshments, snacks, and good conversation
 
-Original core contributors to the budget party application are as follows: 
+### Original core contributors
 
-* Mateo Clark: Developer
-* Grace Atkins: Policy, Budget expert
-* Victoria O'Dell, Designer
-* Miles Gilbert, Designer 
+- Budget Expertise
+  - [Grace Atkins](https://github.com/graceatkins)
+
+- Graphic & UX Design:
+  - [Vickie O'Dell](https://github.com/VictoriaODell)
+  - [Miles Gilbert](https://github.com/brainnews)
+- Web Development:
+  - [Mateo Clarke](https://github.com/mateoclarke)
+- Many volunteers...
 
 
 
