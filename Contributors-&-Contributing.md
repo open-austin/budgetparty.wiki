@@ -1,3 +1,9 @@
+# The Budget Party team is currently on pause. 
+Budget season in Austin is over for 2017 but we are working to evaluate how best to move forward with the project to be ready for the 2018 budget season. 
+
+**Got an idea?** [Reach out to the team!](https://victoria283.typeform.com/to/K5Ppy1) Community feedback is valuable in helping us evaluate our next steps. How can we make Budget Party more valuable for you? 
+
+
 For more information, check out [CONTRIBUTING.md](/CONTRIBUTING.md)
  
 
