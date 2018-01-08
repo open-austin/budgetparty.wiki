@@ -5,8 +5,10 @@ _This page is meant to be a place to watch for communications updates between th
 - Kimberly O., Chief Performance Officer at the City of Austin
 
 ## Some acronyms you might see here
-BP: Budget Party
-CoA: City of Austin
+BP: Budget Party  
+CoA: City of Austin  
+
+---
 
 ### Jan 8, 2018
 Alex set up a meeting with Meredith for Thursday to talk about civics education
