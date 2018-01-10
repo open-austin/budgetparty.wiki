@@ -1,4 +1,4 @@
-_This page is meant to be a place to watch for communications updates between third parties and the Budget Party team._
+_This page is meant to be a place to watch for communications updates between third parties and the Budget Party team. If you'd like to post an update, please do! Make sure to use your Github username when referring to yourself._
 
 ### Characters
 **Meredith N.**, Central Texas Site Director for Generation Citizen  
@@ -11,5 +11,5 @@ _This page is meant to be a place to watch for communications updates between th
 ---
 
 ### Jan 8, 2018
-- Alex set up a meeting with Meredith for Thursday to talk about civics education  
-- Alex sent an email to Kim to reschedule a meeting to discuss how BP could best help CoA goals.
+- @alexpriceco set up a meeting with Meredith for Thursday to talk about civics education  
+- @alexpriceco sent an email to Kim to reschedule a meeting to discuss how BP could best help CoA goals.
