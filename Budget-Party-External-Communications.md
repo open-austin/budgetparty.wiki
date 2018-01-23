@@ -13,3 +13,6 @@ _This page is meant to be a place to watch for communications updates between th
 ### Jan 8, 2018
 - @alexpriceco set up a meeting with Meredith for Thursday to talk about civics education  
 - @alexpriceco sent an email to Kim to reschedule a meeting to discuss how BP could best help CoA goals.
+
+### Jan 30, 2018
+- to meet with Meredith
